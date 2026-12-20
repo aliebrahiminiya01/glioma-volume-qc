@@ -1,0 +1,14 @@
+.DS_Store
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+data/
+private/
+*.nii*
+*.dcm
+*.npz
+*.npy
+*.pt
+*.pth
+*.csv
+!review_curves.csv
